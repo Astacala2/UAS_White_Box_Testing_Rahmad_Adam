@@ -264,3 +264,4 @@ rundownmaker-laravel/
 - `waktu_mulai_khusus` berguna untuk memulai hari baru pada jam berbeda atau memberi jeda eksplisit.
 - Perhitungan dilakukan saat halaman dirender (tanpa menyimpan jam hasil hitung), sehingga selalu konsisten dengan data terbaru.
 - Data contoh menggunakan tanggal 31 Oktober – 1 November 2025 agar format hari berbahasa Indonesia langsung terlihat.
+"# UAS_White_Box_Testing_Rahmad_Adam" 

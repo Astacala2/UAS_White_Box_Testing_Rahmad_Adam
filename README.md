@@ -253,7 +253,7 @@ Selama proses pengembangan dan pengujian aplikasi RundownMaker, LLM digunakan se
 
 Salinan riwayat percakapan dengan LLM dapat diakses melalui lampiran berikut:
 
-- **Salinan percakapan Gemini (PDF):** [Lampiran Chat LLM UAS – RundownMaker](docs/Lampiran_Chat_LLM_UAS_RundownMaker.pdf)
+- **Salinan percakapan Gemini (PDF):** [Lampiran Chat LLM UAS – RundownMaker](Lampiran_Chat_LLM_UAS_RundownMaker.pdf)
 - **Tautan percakapan Claude:** [Lihat Riwayat Chat Claude](https://claude.ai/share/a9d8f42e-c8e5-4b6a-a711-04975c6a5773)
 
 PDF tersebut memuat riwayat diskusi selama pengerjaan UAS, termasuk pembahasan implementasi pengujian White Box, analisis basis path, Control Flow Graph (CFG), serta penyusunan pengujian dan dokumentasi.

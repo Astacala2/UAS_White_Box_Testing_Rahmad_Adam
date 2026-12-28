@@ -249,14 +249,14 @@ rundownmaker-laravel/
 
 ## 7. Lampiran Salinan Chat LLM
 
-> **PLACEHOLDER — isi sebelum dikumpulkan.** Tempel tangkapan layar / salinan percakapan dengan LLM saat membangun aplikasi ini.
->
-> - Tautan berkas (Google Docs / Drive / PDF): `[ISI TAUTAN DI SINI]`
-> - Berkas lokal: `docs/lampiran-chat-llm.pdf`
->
-> Sertakan ringkasan: prompt awal, keputusan desain (skema SQLite, service perhitungan berantai, algoritma rowspan), dan iterasi perbaikan.
+Selama proses pengembangan dan pengujian aplikasi RundownMaker, LLM digunakan sebagai alat bantu untuk berdiskusi, memahami konsep pengujian White Box, menganalisis alur program, serta membantu proses perbaikan dan penyusunan dokumentasi.
 
----
+Salinan riwayat percakapan dengan LLM dapat diakses melalui lampiran berikut:
+
+- **Salinan percakapan Gemini (PDF):** [Lampiran Chat LLM UAS – RundownMaker](docs/Lampiran_Chat_LLM_UAS_RundownMaker.pdf)
+- **Tautan percakapan Claude:** [Lihat Riwayat Chat Claude](https://claude.ai/share/a9d8f42e-c8e5-4b6a-a711-04975c6a5773)
+
+PDF tersebut memuat riwayat diskusi selama pengerjaan UAS, termasuk pembahasan implementasi pengujian White Box, analisis basis path, Control Flow Graph (CFG), serta penyusunan pengujian dan dokumentasi.
 
 ## Catatan Teknis
 

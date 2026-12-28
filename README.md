@@ -130,7 +130,7 @@ Migration dibuat dengan skema standar Laravel sehingga kompatibel dengan MySQL; 
 ### Langkah
 
 ```bash
-cd rundownmaker-laravel
+cd Tugas-RundownMaker-UAS
 
 # 1. Pasang dependensi
 composer install
@@ -190,7 +190,9 @@ rundownmaker-laravel/
 │       └── _item-form.blade.php                  # Form tambah/edit
 ├── public/css/app.css                            # Styling + @media print
 ├── routes/web.php
-├── tests/Feature/RundownTest.php
+├── tests/Feature/
+        ├──RundownTest.php
+        └──BasisPathTest.php
 └── README.md
 ```
 
